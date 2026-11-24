@@ -1,6 +1,6 @@
-const CACHE='meuterreiro-v22200';
+const CACHE='meuterreiro-v22301';
 const ASSETS=[
-  './','./index.html','./manifest.json','./manual.html','./privacidade.html','./termos.html',
+  './','./index.html','./manifest.json','./manual.html','./privacidade.html','./termos.html','./planos.html',
   './assets/logo-meu-terreiro.png',
   './icons/icon-180.png','./icons/icon-192.png','./icons/icon-512.png','./icons/icon-maskable-512.png','./icons/favicon-64.png','./assets/app-icon-meu-terreiro.png'
 ];
