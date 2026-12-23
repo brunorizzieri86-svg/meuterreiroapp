@@ -1,0 +1,12 @@
+MEU TERREIRO · CENTRAL PRIVADA DE PLANOS V3
+
+1. Abra MeuTerreiro-Gerador-Online.html em navegador moderno (Chrome/Edge).
+2. Entre com a conta de desenvolvedor já autorizada no próprio Supabase do Meu Terreiro (não é a senha de qualquer casa).
+3. Casas conectadas: selecione o cliente, confira o identificador e escolha renovação, ilimitado ou encerramento. Confirme a operação.
+4. Códigos: escolha prazo e quantidade, gere e copie. Cada código é de uso único, para cadastro ou renovação; não fica previamente vinculado a uma casa.
+5. Histórico: alterações diretas das assinaturas. Os códigos emitidos, usados e cancelados aparecem na aba de códigos.
+6. O SQL já foi aplicado no projeto correto. O arquivo SQL é fornecido para registro técnico; não é necessário executá-lo novamente.
+7. O app 0.22.3.3 mantém o layout Verde Imperial e consulta o plano ao entrar e a cada minuto enquanto aberto e conectado. Não é necessário o cliente solicitar código para uma renovação direta.
+8. Não publique esse pacote administrativo no GitHub público nem compartilhe suas credenciais. Este pacote não contém senha, token privado ou chave de serviço. O login autenticado e a lista de desenvolvedores são verificados no banco.
+
+Testes: SQL com transação revertida, acesso não autorizado recusado, renovação, plano ilimitado, encerramento, geração, cancelamento e auditoria. Nenhum cadastro de teste permaneceu. Validação sintática JS. Não foi realizada sessão real com as credenciais do administrador nem inspeção visual em navegador nesta etapa.

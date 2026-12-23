@@ -16,7 +16,37 @@ textarea,input{width:100%;margin-top:10px;padding:12px;border-radius:12px;border
 .row{display:flex;gap:10px;margin-top:16px}.btn{flex:1;padding:14px;border-radius:12px;border:0;font:inherit;font-weight:700;cursor:pointer;background:var(--pri2);color:#fff}
 .btn.sec2{background:transparent;color:var(--ink);border:2px solid var(--line)}.btn:disabled{opacity:.4}
 .ok{background:var(--ok)}pre{white-space:pre-wrap;background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:12px;font-size:14px;max-height:220px;overflow:auto}
-</style></head><body><main>
+</style><style id="mt-imperial-visual-v02232">
+@media screen {
+
+:root{--bg:#f0f3ed;--card:#fff;--ink:#1c3028;--mut:#657269;--pri:#246447;--pri2:#246447;--ok:#287344;--line:#dbe3db}
+body{background:linear-gradient(145deg,#f6f8f4,#edf1e9)}
+.card{box-shadow:0 2px 4px #19352609,0 8px 18px #1935260d}
+h1,h2{color:#164936}
+button{box-shadow:inset 0 1px 0 #ffffff35,0 3px 0 #103d29,0 6px 12px #143c3027;background:linear-gradient(180deg,#2f7656,#184a35)}
+button:disabled{cursor:not-allowed}
+input[type=checkbox],input[type=radio]{accent-color:#276c48}
+input:not([type=checkbox]):not([type=radio]),textarea{background:#fcfdfb;border-color:#cedacf;box-shadow:inset 0 1px 3px #203b2810}
+input.bad{border-color:var(--bad)}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid #b99043;outline-offset:2px}
+@media(prefers-color-scheme:dark){
+ :root{--bg:#10291f;--card:#183c2b;--ink:#f0f7f1;--mut:#b7d0c0;--pri:#a9d9b9;--pri2:#8ecd9f;--line:#365a47}
+ body{background:linear-gradient(145deg,#10291f,#183c2b)}
+ h1,h2{color:#f0f7f1}
+ input:not([type=checkbox]):not([type=radio]),textarea{background:#10291f;border-color:#365a47;color:var(--ink)}
+ input.bad{border-color:var(--bad)}
+}
+
+.opt{background:var(--card);color:var(--ink);box-shadow:0 3px 8px #1935260d}
+.opt.on{border-color:#2c8154;background:#e0f0e3;color:#1d5035}
+.btn.sec2{background:var(--card);color:var(--ink);box-shadow:0 2px 5px #1935260d}
+.btn:not(.sec2){background:linear-gradient(180deg,#2f7656,#184a35);color:white}
+.btn.ok{background:linear-gradient(180deg,#248c4b,#166534);color:white}
+@media(prefers-color-scheme:dark){.opt.on{background:#22543b;color:#f0f7f1;border-color:#8ecd9f}}
+
+}
+</style>
+</head><body><main>
 <div id="app"></div>
 </main>
 <script>

@@ -1,4 +1,4 @@
-const CACHE='meuterreiro-v22301';
+const CACHE='meuterreiro-v22303';
 const ASSETS=[
   './','./index.html','./manifest.json','./manual.html','./privacidade.html','./termos.html','./planos.html',
   './assets/logo-meu-terreiro.png',
